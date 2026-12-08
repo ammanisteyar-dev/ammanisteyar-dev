@@ -11,7 +11,7 @@ I build Python automation for small businesses: cleaning messy Excel/CSV files, 
 ## Projects
 - [CSV Cleaner](https://github.com/ammanisteyar-dev/csv-cleaner): fixes messy customer lists, removes duplicates, standardizes dates and phone numbers
 - [Auto Report Generator](https://github.com/ammanisteyar-dev/report-generator): turns raw sales data into an Excel report with totals per product and per month
-- [Small Business Tools](https://small-business-tools.streamlit.app/): free web app that turns bank statements into categorized expense reports (more tools coming)
+- [Small Business Tools](https://small-business-tools.streamlit.app/): free web app that turns bank statements into categorized expenses, WhatsApp chats into order sheets, and invoice PDFs into Excel
 
 ## Tools
 Python, pandas, openpyxl, requests, BeautifulSoup. Also Java and C++.
