@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Amman Isteyar
 
-<!--
-**ammanisteyar-dev/ammanisteyar-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build Python automation for small businesses: cleaning messy Excel/CSV files, generating reports automatically, and scraping data into spreadsheets.
 
-Here are some ideas to get you started:
+## What I can do for you
+- Clean and merge messy spreadsheets
+- Turn raw sales data into automatic reports
+- Pull data from websites into Excel
+- Save hours of repetitive manual work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Coming soon: CSV/Excel Cleaner
+- Coming soon: Auto Report Generator
+- Coming soon: Price Scraper
+
+## Tools
+Python, pandas, openpyxl, requests, BeautifulSoup
+
+## Contact
+Message me on Fiverr or Upwork, or open an issue on any of my repos.
