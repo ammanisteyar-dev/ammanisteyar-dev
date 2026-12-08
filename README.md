@@ -9,12 +9,12 @@ I build Python automation for small businesses: cleaning messy Excel/CSV files, 
 - Save hours of repetitive manual work
 
 ## Projects
-- Coming soon: CSV/Excel Cleaner
-- Coming soon: Auto Report Generator
+- [CSV Cleaner](https://github.com/ammanisteyar-dev/csv-cleaner): fixes messy customer lists, removes duplicates, standardizes dates and phone numbers
+- [Auto Report Generator](https://github.com/ammanisteyar-dev/report-generator): turns raw sales data into an Excel report with totals per product and per month
 - Coming soon: Price Scraper
 
 ## Tools
-Python, pandas, openpyxl, requests, BeautifulSoup
+Python, pandas, openpyxl, requests, BeautifulSoup. Also Java and C++.
 
 ## Contact
 Message me on Fiverr or Upwork, or open an issue on any of my repos.
